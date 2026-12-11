@@ -1,0 +1,231 @@
+/* the 100vh and 100vw set the size of the body to fill the viewport (screen) */
+body {
+  height: 100vh;
+  width: 100vw;
+  display: block;
+  margin: 0;
+  overflow: hidden;
+}
+/* this class specifies shape */
+.row {
+  height: 20%;
+  width: 100%;
+  display: flex;
+}
+
+.row2 {
+  height: 80%;
+  width: 100%;
+  display: flex;
+}
+
+.column {
+  height: 100%;
+  width: 16%;
+  display: block;
+}
+
+.column2 {
+  height: 100%;
+  width: 84%;
+  display: flex;
+}
+
+.column3 {
+  height: 50%;
+  width: 100%;
+  display: block;
+}
+
+.box {
+  height: 100%;
+  width: 50%;
+}
+
+.box2 {
+  height: 100%;
+  width: 25%;
+}
+.box3 {
+  height: 50%;
+  width: 100%;
+}
+
+.logo {
+  height: 100%;
+  width: 33%;
+}
+
+.icon {
+  height: 100%;
+  width: 22%;
+}
+
+.album {
+  height: 50%;
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* these classes specify color */
+.black {
+  background-color: #000000;
+}
+.pink {
+  background-color: #eb5674;
+}
+.yellow {
+  background-color: #fbee40;
+}
+.orange {
+  background-color: #fd5632;
+}
+.grey {
+  background-color: #d3d3d3;
+}
+.dark-grey {
+  background-color: #a9a9a9;
+}
+
+.green {
+  background-color: #008000;
+}
+
+.purple {
+  background-color: #800080;
+}
+
+.red {
+  background-color: #ff0000;
+}
+.orange2 {
+  background-color: #ffa600;
+}
+
+.blue {
+  background-color: #001aff;
+}
+
+.white {
+  background-color: #ffffff;
+}
+
+@media only screen and (max-width: 900px) {
+  .row2 {
+    display: block;
+  }
+  .column {
+    height: 25%;
+    width: 100%;
+    display: flex;
+  }
+
+  .column2 {
+    height: 75%;
+    width: 100%;
+    display: flex;
+  }
+
+  .box3 {
+    height: 100%;
+    width: 50%;
+    display: flex;
+  }
+  .album {
+    height: 100%;
+    width: 100%;
+  }
+}
+
+/* styles if the screen is 600px or less */
+@media only screen and (max-width: 600px) {
+  .column {
+    height: 40%;
+    width: 100%;
+    display: block;
+  }
+
+  .column2 {
+    height: 60%;
+    width: 100%;
+    display: flex;
+  }
+  .box3 {
+    height: 50%;
+    width: 100%;
+  }
+}
+
+.clickable1 {
+  transition: transform 0.5s ease;
+  transform: perspective(600px) rotateY(0deg);
+}
+
+.clickable1 {
+  transition: transform 0.3s ease;
+}
+
+.clickable1:hover {
+  cursor: pointer;
+  transform: scale(1.08, 0.92);
+}
+
+.clickable2 {
+  transition: transform 0.5s ease;
+  transform: perspective(600px) rotateY(0deg);
+}
+
+.clickable2:hover {
+  cursor: pointer;
+  transform: perspective(600px) rotateY(15deg);
+}
+
+.clickable2:active {
+  transform: perspective(600px) rotateY(-15deg) scale(0.95);
+}
+
+.clickable3 {
+  transition: transform 0.5s ease;
+  transform: perspective(600px) rotateY(0deg);
+}
+
+.clickable3:hover {
+  cursor: pointer;
+  transform: perspective(600px) rotateY(-15deg);
+}
+
+.clickable3:active {
+  transform: perspective(600px) rotateY(15deg) scale(0.95);
+}
+
+.clickable4 {
+  filter: brightness(85%) drop-shadow(2px 8px 3px);
+}
+.clickable4:hover {
+  cursor: pointer;
+  filter: brightness(100%) drop-shadow(2px 8px 3px);
+}
+.clickable4:active {
+  filter: drop-shadow(0px 0px 3px);
+}
+
+.clickable5 {
+}
+
+.clickable5:hover {
+  transform: scale(1.04);
+}
+
+.clickable5:active {
+  transform: scale(0.98);
+}
